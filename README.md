@@ -15,6 +15,7 @@ It's an older personal project, kept online mostly for posterity, so the code re
 - `static/`: the Firebase Hosting root. Anything not found here is forwarded to the Cloud Run service (see `firebase.json`).
   `static/peek/privacy/` is the privacy policy of the Peek app, which links to it, so its address has to stay the same.
   `static/peek/support/` is its support page, the Support URL in App Store Connect; the same goes for that address.
+  `static/meal-planner/` is the homepage of Meal Planner, my household's dinner-planning app, and `static/meal-planner/privacy/` its privacy policy. Its Google sign-in client links to both, so those addresses have to stay the same too.
 - `.github/workflows/`: on pushes to `master`, deploys `server/` to Cloud Run and then releases Firebase Hosting.
 
 To run it locally:

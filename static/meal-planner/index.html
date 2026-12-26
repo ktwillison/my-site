@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- Meal Planner's homepage. The Google sign-in client links here, so keep the address, and keep the link
+     to the privacy policy: Google asks for both. Loads nothing from anyone else. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meal Planner</title>
+<meta name="description" content="Meal Planner is a private app for one household. It plans dinners from a Paprika recipe collection, through the Claude app.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://www.katewillison.com/meal-planner/">
+<link rel="icon" href="/assets/images/favicon.ico">
+<style>
+  :root {
+    --bg: #ffffff; --text: #1b1714; --dim: #655c55; --rule: #e4dfd8;
+    --card: #f6f3ee; --accent: #4d6b44;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0b0a; --text: #efe6d8; --dim: #a89d94; --rule: #332d29;
+      --card: #1b1714; --accent: #a6c09d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 700px; margin: 0 auto; padding: 48px 20px 80px; }
+  header { margin-bottom: 32px; }
+  .logo { display: block; width: 64px; height: 64px; margin-bottom: 20px; }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.015em; margin: 0 0 6px; }
+  h2 { font-size: 23px; line-height: 1.25; letter-spacing: -0.01em; margin: 52px 0 12px; scroll-margin-top: 16px; }
+  h3 { font-size: 18px; line-height: 1.35; margin: 30px 0 8px; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 7px; }
+  a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+  .date { color: var(--dim); margin: 0; }
+  .summary { background: var(--card); border-radius: 14px; padding: 22px 24px 14px; }
+  .summary h2 { margin: 0 0 10px; font-size: 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 16px; font-size: 16px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 16px 11px 0; border-bottom: 1px solid var(--rule); }
+  th:last-child, td:last-child { padding-right: 0; }
+  thead th { color: var(--dim); font-size: 14px; font-weight: 600; }
+  tbody th { font-weight: 600; width: 27%; }
+  footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--dim); font-size: 15px; }
+  @media (max-width: 560px) {
+    main { padding-top: 32px; }
+    h1 { font-size: 30px; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    table, tbody, tr, tbody th, td { display: block; width: 100%; }
+    tr { border-bottom: 1px solid var(--rule); padding: 12px 0; }
+    tbody th, td { border: 0; padding: 0 0 3px; }
+    td[data-label]::before { content: attr(data-label) ": "; color: var(--dim); }
+  }
+  @media print {
+    :root { --bg: #fff; --text: #000; --dim: #444; --rule: #bbb; --card: #f3f3f3; --accent: #000; }
+    main { max-width: none; padding: 0; }
+    h2, h3 { break-after: avoid; }
+    tr, .summary { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+    <rect width="64" height="64" rx="14" fill="#4d6b44"/>
+    <path fill="#f6f3ee" d="M12 33h40a20 20 0 0 1-12 18.3V53H24v-1.7A20 20 0 0 1 12 33Z"/>
+    <path fill="none" stroke="#f6f3ee" stroke-width="3" stroke-linecap="round" d="M24 26c-3-4 3-6 0-11M32 26c-3-4 3-6 0-11M40 26c-3-4 3-6 0-11"/>
+  </svg>
+  <h1>Meal Planner</h1>
+  <p class="date">Dinner planning for one household</p>
+</header>
+
+<p>Meal Planner helps my household decide what’s for dinner. It connects the <a href="https://claude.ai/">Claude</a> app to our recipes and meal calendar in <a href="https://www.paprikaapp.com/">Paprika</a>, so we can plan the week by asking.</p>
+
+<h2 id="does">What it does</h2>
+<ul>
+  <li><strong>Finds recipes</strong> in our collection by ingredient, category, cooking time or season.</li>
+  <li><strong>Shows what’s planned</strong> on the dinner calendar.</li>
+  <li><strong>Adds and swaps dinners</strong>, after showing a preview of what will change.</li>
+</ul>
+
+<h2 id="who">Who can use it</h2>
+<p>Meal Planner is a personal project, not a public service. Only the people in my household can use it, and there is no sign-up. We sign in with Google so that it can tell us from everyone else. It does not read anyone’s Gmail, Calendar, Drive or other Google data.</p>
+
+<h2 id="privacy">Privacy</h2>
+<p>The <a href="/meal-planner/privacy/">privacy policy</a> says what Meal Planner receives when someone signs in, where it goes and how to have it deleted.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Kate (Willison) Jonason<br><a href="mailto:kwillison%2Bmealplanner@alumni.stanford.edu?subject=Meal%20Planner">kwillison+mealplanner@alumni.stanford.edu</a></p>
+</main>
+</body>
+</html>

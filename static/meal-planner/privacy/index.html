@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!-- Meal Planner's privacy policy. The Google sign-in client links here, so keep the address.
+     Loads nothing from anyone else (no web fonts, scripts or analytics), as the page itself promises.
+     Before changing what it says, check it against what the connector does (docs/CONNECTOR.md in the
+     recipe-manager repository). Change the effective date with it. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meal Planner Privacy Policy</title>
+<meta name="description" content="What Meal Planner receives when you sign in with Google, what it is used for, who handles it, and how to have it deleted.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://www.katewillison.com/meal-planner/privacy/">
+<link rel="icon" href="/assets/images/favicon.ico">
+<style>
+  :root {
+    --bg: #ffffff; --text: #1b1714; --dim: #655c55; --rule: #e4dfd8;
+    --card: #f6f3ee; --accent: #4d6b44;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0b0a; --text: #efe6d8; --dim: #a89d94; --rule: #332d29;
+      --card: #1b1714; --accent: #a6c09d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 700px; margin: 0 auto; padding: 48px 20px 80px; }
+  header { margin-bottom: 32px; }
+  .logo { display: block; width: 64px; height: 64px; margin-bottom: 20px; }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.015em; margin: 0 0 6px; }
+  h2 { font-size: 23px; line-height: 1.25; letter-spacing: -0.01em; margin: 52px 0 12px; scroll-margin-top: 16px; }
+  h3 { font-size: 18px; line-height: 1.35; margin: 30px 0 8px; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 7px; }
+  a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+  .date { color: var(--dim); margin: 0; }
+  .summary { background: var(--card); border-radius: 14px; padding: 22px 24px 14px; }
+  .summary h2 { margin: 0 0 10px; font-size: 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 16px; font-size: 16px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 16px 11px 0; border-bottom: 1px solid var(--rule); }
+  th:last-child, td:last-child { padding-right: 0; }
+  thead th { color: var(--dim); font-size: 14px; font-weight: 600; }
+  tbody th { font-weight: 600; width: 27%; }
+  footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--dim); font-size: 15px; }
+  @media (max-width: 560px) {
+    main { padding-top: 32px; }
+    h1 { font-size: 30px; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    table, tbody, tr, tbody th, td { display: block; width: 100%; }
+    tr { border-bottom: 1px solid var(--rule); padding: 12px 0; }
+    tbody th, td { border: 0; padding: 0 0 3px; }
+    td[data-label]::before { content: attr(data-label) ": "; color: var(--dim); }
+  }
+  @media print {
+    :root { --bg: #fff; --text: #000; --dim: #444; --rule: #bbb; --card: #f3f3f3; --accent: #000; }
+    main { max-width: none; padding: 0; }
+    h2, h3 { break-after: avoid; }
+    tr, .summary { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+    <rect width="64" height="64" rx="14" fill="#4d6b44"/>
+    <path fill="#f6f3ee" d="M12 33h40a20 20 0 0 1-12 18.3V53H24v-1.7A20 20 0 0 1 12 33Z"/>
+    <path fill="none" stroke="#f6f3ee" stroke-width="3" stroke-linecap="round" d="M24 26c-3-4 3-6 0-11M32 26c-3-4 3-6 0-11M40 26c-3-4 3-6 0-11"/>
+  </svg>
+  <h1>Meal Planner Privacy Policy</h1>
+  <p class="date">Effective <time datetime="2026-12-26">26 December 2026</time></p>
+</header>
+
+<p><a href="/meal-planner/">Meal Planner</a> is a private app that my household uses to plan dinners through the Claude app. It is run by me, Kate (Willison) Jonason, and is not open to the public.</p>
+
+<section class="summary" aria-labelledby="short">
+  <h2 id="short">The short version</h2>
+  <ul>
+    <li><strong>Google sign-in is used only to check who you are.</strong> Meal Planner cannot see your Gmail, Calendar, Drive, contacts or anything else in your Google Account.</li>
+    <li><strong>There is no advertising, analytics or tracking,</strong> and I do not sell data.</li>
+    <li><strong>You can have your data deleted</strong> by writing to me.</li>
+  </ul>
+</section>
+
+<h2 id="google">What comes from your Google Account</h2>
+<p>When you sign in, Google shares your <strong>name, email address, profile picture and Google account ID</strong>. It never shares your password.</p>
+<p>This goes to <a href="https://workos.com/legal/privacy">WorkOS</a>, whose AuthKit service runs the sign-in for me. It uses the information to recognise you, and keeps it as your user record. Like most sign-in services, it also records technical details of each sign-in, such as the time, IP address and browser.</p>
+<p>Meal Planner’s own server gets only an ID that AuthKit made for you, which it compares with a list of the people allowed in. I can see your user record in WorkOS, and use it only to manage who has access.</p>
+<p>Information from your Google Account is not used for anything else. It is not used for advertising or to train AI models.</p>
+
+<h2 id="other">What else Meal Planner handles</h2>
+<ul>
+  <li><strong>Recipes and the meal calendar.</strong> These come from my household’s Paprika account. Meal Planner keeps a private copy of the recipes so that it can search them, and saves the changes we ask for in Paprika.</li>
+  <li><strong>An activity log.</strong> Each request is recorded with the time, your AuthKit ID, what was asked for (such as a search or a date) and whether it worked. I use it to check what was changed and to fix faults.</li>
+</ul>
+
+<h2 id="recipients">Who handles the data</h2>
+<table>
+  <thead><tr><th scope="col">Company</th><th scope="col">What it handles</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">WorkOS</th><td data-label="Handles">Sign-in, including the information from your Google Account</td></tr>
+    <tr><th scope="row">Google Cloud</th><td data-label="Handles">Hosting: the server, the copy of the recipes and the activity log</td></tr>
+    <tr><th scope="row">Anthropic</th><td data-label="Handles">Your conversation in the Claude app, and the recipes and calendar entries Meal Planner returns to it. Claude also holds a sign-in token for Meal Planner, which gives it no access to your Google Account. <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a> applies.</td></tr>
+    <tr><th scope="row">Paprika</th><td data-label="Handles">The household’s recipes and meal calendar</td></tr>
+  </tbody>
+</table>
+<p>I do not share data with anyone else, unless the law requires it. These companies may handle it outside the country you live in, including in the United States.</p>
+
+<h2 id="retention">How long it is kept</h2>
+<ul>
+  <li><strong>Your user record</strong> is kept while you use Meal Planner, and deleted when you stop or ask me to.</li>
+  <li><strong>The activity log</strong> is deleted automatically after about 30 days.</li>
+  <li><strong>The copy of the recipes</strong> is kept while Meal Planner is in use.</li>
+</ul>
+
+<h2 id="security">Security</h2>
+<p>Data is sent over encrypted connections. Every request needs a valid sign-in from someone on the list, and the server’s passwords and keys are kept in Google Cloud’s Secret Manager.</p>
+
+<h2 id="choices">Your choices</h2>
+<ul>
+  <li><strong>Remove access.</strong> Disconnect Meal Planner in the Claude app’s settings, and remove it from your <a href="https://myaccount.google.com/connections">Google Account’s connections</a>.</li>
+  <li><strong>See, correct or delete your data.</strong> Write to me and I will do it within a month.</li>
+</ul>
+<p>If you are not in my household and signed in anyway, Meal Planner will have refused you, but WorkOS may have kept a user record. Write to me and I will delete it.</p>
+
+<h2 id="changes">Changes to this policy</h2>
+<p>If this policy changes, I will post the new version here with a new date. If Meal Planner starts using Google data in a new way, I will tell the people who use it first.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Kate (Willison) Jonason<br><a href="mailto:kwillison%2Bmealplanner@alumni.stanford.edu?subject=Meal%20Planner%20privacy">kwillison+mealplanner@alumni.stanford.edu</a></p>
+
+<footer>This page sets no cookies and loads nothing from other companies. Google hosts this website and, like any web host, records visits in its server logs, including IP addresses.</footer>
+</main>
+</body>
+</html>
